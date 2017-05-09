@@ -1,1 +1,1 @@
-![](bild.pmg)
+![](bild.png)
