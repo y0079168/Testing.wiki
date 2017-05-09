@@ -1,1 +1,1 @@
-Welcome to the Testing wiki!
+![](test.pdf)Welcome to the Testing wiki!
